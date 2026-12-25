@@ -2,7 +2,7 @@
 
 [Ana sayfa](../README.md) · [Görsel rehber](../docs/gorsel-rehber.md)
 
-Bu yedi PNG, Arka Sıra için ChatGPT’nin yerleşik görsel üretim aracıyla hazırlandı. Önce kapak çizildi. Karakterlerin yüzlerini ve kıyafetlerini tutarlı tutmak için diğer çizimlerde kapak ve ondan üretilen karakter tabloları referans alındı.
+Bu dokuz PNG, Arka Sıra için ChatGPT’nin yerleşik görsel üretim aracıyla hazırlandı. Önce kapak çizildi. Karakterlerin yüzlerini ve kıyafetlerini tutarlı tutmak için diğer çizimlerde kapak ve ondan üretilen karakter tabloları referans alındı. [Vize Haftası](../docs/vize-haftasi.md) ekranları için sahne ve oynanış taslaklarına Antigravity üzerinden Gemini Neon katkı verdi.
 
 | Dosya | Boyut | Görsel referans |
 | --- | --- | --- |
@@ -13,6 +13,8 @@ Bu yedi PNG, Arka Sıra için ChatGPT’nin yerleşik görsel üretim aracıyla 
 | [Selin Hoca](selin-hoca.png) | 1585 × 992 px | Karakterler |
 | [Kampüsten üç oyun](kampusten.png) | 1585 × 992 px | Üçlü ekran taslağı, Selin Hoca |
 | [Kıl Payı ve defter](kil-payi.png) | 1585 × 992 px | Selin Hoca, Bıyıklı Ördek, Karakterler |
+| [Kopya 101](kopya-101.png) | 1586 × 992 px | Karakterler, Selin Hoca, Bıyıklı Ördek |
+| [Vize Haftası](vize-haftasi.png) | 1586 × 992 px | Karakterler, Selin Hoca, Kampüsten üç oyun |
 
 ## Üretime geçerken
 

@@ -8,9 +8,9 @@ Mazeret Üniversitesi'nde sınıf temsilcisi seçimi var. Kazanan, sınıfın me
 
 Android ve iOS için dikey ekranda oynanacak, kara mizahlı bir 2D mini oyun serisi. Herkes yetişkin. Her olay 15–25 saniye sürüyor. Şakayı yapan bir sonraki turda hedefe dönüşebiliyor.
 
-**Aşama · Konsept 0.2** — Bu depoda oyun planı ve görsel taslaklar var. Geliştirme henüz başlamadı.
+**Aşama · Konsept 0.3** — Dokuz mini oyun ve görsel taslakları planlandı. Geliştirme henüz başlamadı.
 
-[Oyun planı](docs/oyun-plani.md) · [Seriler ve rövanşlar](docs/tekrar-oynama.md) · [Çizgi dili](docs/gorsel-rehber.md) · [Üretim planı](docs/uretim-plani.md) · [Görsel arşivi](gorseller/README.md)
+[Oyun planı](docs/oyun-plani.md) · [Vize Haftası](docs/vize-haftasi.md) · [Seriler ve rövanşlar](docs/tekrar-oynama.md) · [Çizgi dili](docs/gorsel-rehber.md) · [Üretim planı](docs/uretim-plani.md) · [Görsel arşivi](gorseller/README.md)
 
 ## Bir çizgi daha?
 
@@ -31,8 +31,24 @@ Nihat Hoca tahtaya yazarken parmağını basılı tut. Defterde hocanın bıyık
 | **İki Dakika Yalnız** · Kulis | Efe ve Duru'nun kalpleri buluştuğunda öpüş. | Kapının buzlu camında bir gölge beliriyor. |
 | **Gözüm Tahtada** · Perspektif dersi | Selin Hoca dönmeden bakışını tahtaya çevir. | Gözlüğü parlıyor ve sana son çizdiği şekli soruyor. |
 | **Mikrofon Açık** · Sonraki gün | Baran'ın seçim konuşmasını tek kişilik alkışla sabote et. | Mikrofon bir anda sana çevriliyor. |
+| **Kopya 101** · Sınav | Duru'nun kâğıdından üç şekli sürükle. | Selin'in gölgesi kâğıdına düşüyor. |
+| **Son Tost** · Kantin | Çayı dökmeden tepsiyi son tosta uzat. | Baran'ın kırmızı kolu tezgâhın üstünde beliriyor. |
+| **Bahane Bürosu** · Disiplin odası | Kanıt kartını doğru bahaneye kaydır. | Nihat mührü kaldırıyor. |
+| **Uçuşa Yasak** · Amfi | Kâğıt uçağı sepete at. | Perdeler kıpırdıyor, Selin sınıfa dönüyor. |
 
 ![Adayı Şişir, İki Dakika Yalnız ve Gözüm Tahtada için üç dikey ekran taslağı](gorseller/kampusten.png)
+
+## Vize haftası
+
+Sınıf birden sessizleşiyor. Selin'in gözlüğü parlıyor. Parmak hâlâ kâğıttaysa **bırak**. Üç şekli kopyaladığında kâğıdı 100 puanla teslim edebilirsin. Altın yıldız için bir kez daha denersen ya 150 alırsın ya da sınavın yanar.
+
+![Kopya 101 için üç ekran. Şekli sürükle, uyarıda bırak, puanını riske atıp atmayacağına karar ver.](gorseller/kopya-101.png)
+
+Akşam disiplin odasında karşına ya sınav kâğıdın ya da Baran'ın yazılı ifadesi çıkar. Öğle arasında döktüğün çay bile kanıt olabilir.
+
+![Kantinde Son Tost, disiplin odasında Bahane Bürosu ve sınıfta Uçuşa Yasak](gorseller/vize-haftasi.png)
+
+[Dört yeni oyunun kuralları, kaybetme koşulları ve örnek sınav turu](docs/vize-haftasi.md)
 
 ## Gözüm tahtada hocam!
 

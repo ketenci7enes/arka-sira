@@ -57,8 +57,10 @@ Tahtadaki şekil her aralıkta en az 1 saniye net görülebilir. Son şeklin gö
 
 1. **İlk gün** çizim, seçim afişi ve kulis. İlk gazeteden sonra Selin Hoca'nın dersi ve serbest seçim açılır.
 2. **İkinci gün** perspektif, afiş rövanşı ya da normal afiş, sonra kulis. İkinci gazetede Mikrofon Açık eklenir.
-3. **Sonraki günler** sabah iki hoca dönüşümlü gelir. Öğlen afiş veya rövanş, akşam kulis veya mikrofon oynanır. Son oynanan programın birebir tekrarı önlenir.
-4. **Ek sınav** bir günü hiç yakalanmadan bitirince açılır. Aynı üç tur daha kısa güvenli aralıklarla oynanır. Uyarılar hiçbir zaman 0,6 saniyenin altına düşmez. Bu modun rekoru ayrıdır.
+3. **Üçüncü gün** [Vize Haftası](vize-haftasi.md) başlar. Kopya 101, Son Tost ve Bahane Bürosu sırasıyla oynanır. İlk iki turun sonuçları kurulda kanıt kartı olur.
+4. **Dördüncü gün** Uçuşa Yasak ile açılır. Öğlen seçim afişi veya bekleyen rövanş, akşam Mikrofon Açık oynanır. Artık dokuz oyun da serbest seçimde açıktır.
+5. **Sonraki günler** sabah çizim, perspektif, uçak veya sınav seçilir. Öğlen kantin, afiş veya rövanş oynanır. Akşam kulis, mikrofon veya kurul gelir. Sınav ve kantin birlikte geldiyse gün kurulda biter. Önceki günün üçlüsü aynen tekrarlanmaz.
+6. **Ek sınav** bir günü hiç yakalanmadan bitirince açılır. Aynı üç tur daha kısa güvenli aralıklarla oynanır. Uyarılar hiçbir zaman 0,6 saniyenin altına düşmez. Bu modun rekoru ayrıdır. Kopya 101 ise normal programa ait tek bir oyundur.
 
 Burada gün, üç olaylık oyun oturumudur. Bir sonraki gün hemen başlayabilir. Enerji bekleme süresi, giriş serisi kaybı veya rastgele ödül kutusu yok. Her turun sonunda oyuncu gazetesini saklayabilir ya da bırakabilir.
 

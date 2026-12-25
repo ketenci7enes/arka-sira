@@ -2,7 +2,7 @@
 
 [Ana sayfa](../README.md) · [Görsel rehber](gorsel-rehber.md) · [Seriler ve rövanşlar](tekrar-oynama.md) · [Üretim planı](uretim-plani.md)
 
-**Tasarım taslağı 0.2** · Android ve iOS · Dikey ekran · Tek oyuncu · Türkçe
+**Tasarım taslağı 0.3** · Android ve iOS · Dikey ekran · Tek oyuncu · Türkçe
 
 ## Açılış şakası
 
@@ -30,7 +30,7 @@ Zorbalık, grubun birbirine uyguladığı sosyal baskı ve rövanşlar üzerinde
 
 1. Ders programında üç olay görünür. Her birinin girişinde tek kare ve tek fiil vardır.
 2. Oyuncu 15–25 saniyelik bir sahne oynar. Çevreyi okur, hamlesini yapar, biri bakmadan önce durur.
-3. Hedef tamamlanınca **Toparla** düğmesi açılır. İsterse bir kereliğine işi abartıp ek puan alabilir.
+3. Hedef tamamlanınca oyuncu 100 puanı koruyabilir ya da bir kez daha risk alıp 150 puanı deneyebilir. Düğme bu kararı olaya göre anlatır. Amfide **Toparla**, sınavda **Teslim et**.
 4. Başarı ya da yakalanma bir karikatür karesine dönüşür. Her sonuçtan tek dokunuşla tekrar oynanabilir veya güne devam edilebilir.
 5. Gün sonunda üç sonuç, kampüs gazetesinin tek sayısında birleşir. Ördek çizimi, sunum ve koridor haberi o gün yaşananlara göre değişir. Bir günün hedef süresi geçişlerle birlikte 75–90 saniye.
 
@@ -83,6 +83,12 @@ Bu bölüm ilk gazete tamamlandığında açılır. Sonraki günlerde Bıyıklı
 **Sesi taklit etmek için üç vuruşu tekrarla.** Baran'ın abartılı seçim konuşması sırasında masaya ritim tutarak karikatürize bir alkış başlat. Baran mikrofonu salona çevirince dur. Ek hamlede bütün yemekhane aynı anda tek bir kez alkışlar. Bu tur sessiz modda da halka darbeleriyle okunur.
 
 > Baran — “Muhalefet tek kişi ama yankısı var.”
+
+### 06–09 · Vize Haftası
+
+**Kopya 101** ile sınavda şekil kopyala. **Son Tost** ile Baran'dan önce tezgâha ulaş. **Bahane Bürosu** önceki derslerin sonuçlarını kanıt kartlarına çevirir. **Uçuşa Yasak** bölümünde kâğıt uçağı sepete indir.
+
+[Altı ekran taslağı ve dört oyunun ayrıntılı tasarımı](vize-haftasi.md) · [Derslerin açılma sırası](tekrar-oynama.md)
 
 ## İlk prototipin kuralları
 

@@ -47,6 +47,19 @@ Yetişkinlere yönelik bir mizah dergisinin arka kapağı gibi. Burunlar köşel
 
 Kıl Payı damgası parmak hizasının üstünde kısa süre görünür. Soru düğmeleri şekil olarak da farklıdır. Defterde kazanılmış parçaların konturu beyaz, boş yuvalarınki kesik çizgilidir.
 
+## Vize haftasında gerilim
+
+Sürüklerken parmak ekranın alt bölümünü kapatır. Bu yüzden tehlikenin kaynağı her zaman elin üzerinde kalır. Kâğıt, tepsi ve uçak eldeyken ekrandaki büyük fiil, devam eden hareketi tarif eder. Aynı anda ikinci düğmeye basmak gerekmez.
+
+| Sahne | Önce ne hareket eder? | Ne duyulur? | Uyarı nerede kalır? |
+| --- | --- | --- | --- |
+| [Kopya 101](../gorseller/kopya-101.png) | Selin'in omzu, sonra gözlük parıltısı | Sınıf uğultusu kesilir, tek topuk sesi | Tahtadaki ünlem ve sıraya düşen gölge |
+| [Son Tost](../gorseller/vize-haftasi.png) | Baran'ın kırmızı kolu | İki maşa tıkırtısı | Tezgâh kenarı ve bardaktaki dalga |
+| Bahane Bürosu | Mühür yukarı kalkar | Kalem susar, kâğıt hışırdar | Masanın üst yarısında büyüyen gölge |
+| Uçuşa Yasak | Selin'in eli gözlüğe gider | Tebeşir durur | Baş hizasında üçgen ünlem |
+
+Korku, yakalanacağını önceden sezip ne kadar süren kaldığını kestirmeye çalışmaktan gelir. İlk derste uyarıyı 0,9 saniye göster. Zor modda da en az 0,6 saniye bırak. Sarsıntı ve ani yüksek ses olmadan, ses kapalıyken de aynı karar verilebilmeli.
+
 ## Renk ve yazı
 
 | Renk | Hedef değer | Kullanım |

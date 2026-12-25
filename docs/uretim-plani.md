@@ -13,7 +13,8 @@
 | 2 · İlk tam sahne | Nihat'ın dönüşü, defter animasyonu, kravat kararı, ses, titreşim ve sonuç karikatürleri | Android telefonda oynanır. Aynı sahne için ilk iPhone derlemesi denenir. Elin kapattığı alanlar ve gecikme gözden geçirilir. |
 | 3 · Bir kampüs günü | Afiş, kulis, üç derslik program, gazete ve cihazda yerel rekor | Oyuncu üç ayrı hareketi öğrenebilir. Gün bitebilir, gazete doğru sonuçları gösterir ve tekrar başlatmak mümkündür. |
 | 4 · İkinci gün | Selin Hoca'nın perspektif dersi, şekil sorusu, rövanş, mikrofon, çıkartmalar ve ek sınav | Beş oyun ve rövanş açılabilir. Soru anında cevap görünmez. 12 ödülün koşulları ayrı ayrı doğrulanır. |
-| 5 · Kapalı test | Android ve iOS test sürümleri, okunaklılık ve içerik kontrolü | Küçük ekran, uzun ekran, çentik, ses kapalı ve tek elle kullanım sonuçlarına göre düzeltmeler yapılır. |
+| 5 · Vize haftası | Kopya 101, Son Tost, Bahane Bürosu ve Uçuşa Yasak | Dokuz oyun arasından üçlü programlar kurulabilir. Sınav sonucu disiplin kartına yansır. Sessiz modda her tehdit anlaşılır. |
+| 6 · Kapalı test | Android ve iOS test sürümleri, okunaklılık ve içerik kontrolü | Küçük ekran, uzun ekran, çentik, ses kapalı ve tek elle kullanım sonuçlarına göre düzeltmeler yapılır. |
 
 ### İlk deneme neden amfide?
 
@@ -23,10 +24,12 @@
 
 ## Teknik öneri
 
-**Godot 4 ve GDScript** önerisi henüz motor seçimi aşamasında. Tek bir 2D sahnede bağımsız pozlar, arayüz bileşenleri ve küçük animasyonlar kullanmak üç mini oyun için de yeterli görünüyor.
+**Godot 4 ve GDScript** önerisi henüz motor seçimi aşamasında. [Godot'un yerleşik 2D araçları](https://godotengine.org/features/) ile her olay ayrı bir sahne olabilir. Sayaç, ipuçları ve gazete ortak kalırken kalem, tepsi veya uçak kendi hareket kurallarını kullanabilir.
+
+Godot ücretsiz ve açık kaynaklı. [MIT lisansı](https://godotengine.org/license/) ticari kullanıma izin veriyor. Motora abonelik veya gelir payı ödenmiyor. Dağıtımda motorun telif bildirimi, lisans metni ve kullanılan üçüncü taraf bileşenlerin bildirimleri [lisanslar ekranında](https://docs.godotengine.org/en/stable/about/complying_with_licenses.html) sunulacak. Mağaza üyelikleri, cihazlar ve harici görsel ya da ses lisansları ayrı bütçe kalemleri.
 
 - **Ortak kısım** tur süresi, güvenli an, uyarı, bakış, puan, duraklatma ve sonuç ekranı. Her oyunun kendi hareketini ve ilerleme ölçüsünü tanımlaması yeterli.
-- **Sahneye özel kısım** çizimde basılı tutma süresi, afişte portrenin boyutu, kuliste kalplerin çakışması. Uyarı kaynağı da her sahnede farklı.
+- **Sahneye özel kısım** çizimde basılı tutma süresi, afişte portrenin boyutu, kuliste kalplerin çakışması, sınavda sürüklenen sembol ve uçakta atış açısı. Uyarı kaynağı da her sahnede farklı.
 - **Kayıt** ses ve titreşim tercihleri, açılan çıkartmalar, dersler, son gazete ve mod başına rekor cihazda tutulur. Gazete, oyun içindeki kurgusal olaylardan oluşur. Fotoğraf, rehber, mikrofon ve gerçek mesajlaşma gerekmez.
 - **Ekran** 1080 × 1920 dikey tasarım. Çizimler ve arayüz ayrı katmanlarda. Uzun ekranlarda duvar ve masa uzar. Düğmeler ve yüzler güvenli bölgede kalır. Küçük ekranda okunaklılık öncelikli.
 
@@ -45,7 +48,7 @@ Resmî başvurular · [Android dışa aktarımı](https://docs.godotengine.org/e
 
 ## İlk sürüm için kabul listesi
 
-- [ ] Tek parmakla üç sahne de tamamlanabilir. Afiş için alternatif dikey sürükleme çalışır.
+- [ ] Tek parmakla dokuz sahne de tamamlanabilir. Afiş için alternatif dikey sürükleme çalışır.
 - [ ] Her tehlikede görsel işaret bulunur. Oyuncunun sesi duyması veya rengi ayırt etmesi gerekmez.
 - [ ] Telefon çağrısı, ekran kilidi ve uygulama değişimi turu duraklatır. Oyuna dönünce yeni bir dokunuş beklenir.
 - [ ] Aynı anda biten çizgi ve geri sayım oyuncu lehine sonuçlanır. Bitmiş çizim kaybolmaz.
